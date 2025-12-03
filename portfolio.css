@@ -1,0 +1,268 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #fdf4f1; /* Nude clair */
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: #2563eb; 
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .nav-brand {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.navbar .nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.navbar .nav-menu li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.navbar .nav-menu li a:hover {
+    color: #f5c6aa; 
+}
+
+.Bang {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Accessible focus styles */
+a:focus, button:focus, input:focus, textarea:focus {
+    outline: 3px solid rgba(37,99,235,0.25);
+    outline-offset: 2px;
+}
+
+
+.Moi {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem 2rem;
+    background: linear-gradient(135deg, #2563eb 50%, #fdf4f1 50%);
+    color: white;
+}
+
+.Moi-content {
+    flex: 1;
+    text-align: left;
+}
+
+.Moi-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+
+
+
+.Moi-content p {
+    margin-bottom: 1.5rem;
+    font-size: 1.2rem;
+}
+
+.cta-button {
+    background: #f5c6aa;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #1f2937;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.cta-button:hover {
+    background: #fff;
+}
+
+.Moi-image img {
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    max-width: 400px;
+    width: 100%;
+    margin-left: 35px; 
+}
+
+
+
+section {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #2563eb;
+}
+
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+}
+
+.skill-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+.skill-card h3 {
+    margin-top: 1rem;
+    color: #1f2937;
+}
+
+
+.projects-grid {
+    display: grid;
+    /* Affiche trois colonnes fixes (chaque carte a une largeur min/max) et centre la grille */
+    grid-template-columns: repeat(3, minmax(260px, 320px));
+    gap: 2rem;
+    justify-content: center; /* centre la grille elle-même */
+    justify-items: stretch; /* étire les cartes pour occuper l'espace disponible dans chaque cellule */
+    width: 100%;
+    max-width: 1100px; /* limite la largeur totale pour rester centré sur grands écrans */
+    margin: 0 auto; /* centre horizontalement le conteneur */
+}
+
+/* Responsive : en dessous de 900px, revenir à auto-fit pour empiler/adapter les cartes */
+@media (max-width: 900px) {
+    .projects-grid {
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        justify-items: stretch;
+        max-width: 100%;
+        padding: 0 1rem;
+    }
+}
+
+.projects-grid .project-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 0.6rem;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+.project-link:hover,
+.project-link:focus {
+    text-decoration: underline;
+}
+
+.apprentissage-grid .apprentissage-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.apprentissage-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem; 
+    margin-top: 2rem;
+}
+
+.apprentissage-card {
+    background: white;
+    border-radius: 15px;
+    padding: 2rem;
+    margin: 1rem; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+
+
+.contact-form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+.contact-form button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 0.8rem;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.contact-form button:hover {
+    background: #1d4ed8;
+}
+
+
+footer {
+    background: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+
+@media (max-width: 768px) {
+    .navbar .nav-menu { display: none; }
+    .navbar .nav-menu.open { display: flex; flex-direction: column; gap: 1rem; margin-top: 0.5rem; }
+    .Bang { display: block; background: transparent; border: none; color: white; }
+    .navbar { padding: 0.75rem 1rem; }
+    .Moi { flex-direction: column-reverse; text-align: center; padding: 2rem 1rem; }
+    .Moi-content { color: #1f2937; } 
+    .Moi-image img { margin: 1rem auto 0; }
+}

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Digital - Martial Felix Kantoussan</title>
+    <meta name="description" content="Portfolio de Martial Félix Kantoussan, développeur web passionné par la création d'expériences digitales innovantes.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+   
+    
+    <nav class="navbar">
+        <div class="nav-brand">PORTFOLIO de Martial Félix KANTOUSSAN</div>
+        <ul id="nav-menu" class="nav-menu">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#apprentissage">Apprentissage</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="Bang" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">☰</button>
+    </nav>
+
+    
+    <section id="accueil" class="Moi">
+        <div class="Moi-content">
+            <h1>DÉVELOPPEUR WEB</h1>
+            <p>Passionné par la création d'expériences digitales innovantes</p>
+            <button class="cta-button" onclick="location.href='#projets'">Voir mes projets</button>
+        </div>
+        <div class="Moi-image">
+            <img src="martial.jpg" alt="Portrait de Martial Félix Kantoussan, développeur web" width="500" height="333">
+        </div>
+    </section>
+
+    
+    <section id="a-propos" class="about">
+        <h2> À propos de moi</h2>
+        <div class="about-content">
+            <p>
+                Au-delà du code, je suis quelqu'un de <strong>sociable</strong> qui aime créer des liens avec les autres. 
+                Le sport occupe une place importante dans ma vie, particulièrement le <strong>basketball</strong> et le <strong>football</strong>. 
+                Ces deux passions m'ont appris l'esprit d'équipe, la persévérance et l'importance de la stratégie — des qualités que j'applique aussi dans mes projets de développement.
+            </p>
+            <p>
+                Que ce soit sur un terrain de basket ou devant mon écran, j'aime relever des défis et collaborer pour atteindre des objectifs communs !
+            </p>
+        </div>
+    </section>
+
+    
+    <section id="competences" class="skills">
+        <h2> Mes Compétences</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                
+                <h3>Langages</h3>
+                <p>Anglais (basique), Wolof</p>
+            </div>
+            <div class="skill-card">
+                
+                <h3>Compétences techniques</h3>
+                <p>C++, HTML, CSS, Python, Merise, SQL, Base de données</p>
+            </div>
+            <div class="skill-card">
+                <h3>Soft skills</h3>
+                <p>Autonomie, Travail en équipe, Créativité</p>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="projets" class="projects">
+        <h2> Mes Projets</h2>
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <h3>Portfolio — Site personnel (celui-ci)</h3>
+                <p>Ce portfolio est une vitrine statique en HTML et CSS, conçue pour présenter mes compétences, parcours et projets.</p>
+                <p><strong>Technos :</strong> HTML, CSS, responsive design</p>
+                <a href="javascript:void(0)" class="project-link" aria-label="Voir le portfolio">Voir le projet</a>
+            </div>
+
+            <div class="project-card">
+                <h3>JobBoard — Gestion d'annonces</h3>
+                <p>Plateforme de gestion d'annonces permettant de poster et rechercher des offres. Comprend interfaces front-end et logique serveur pour stocker les annonces.</p>
+                <p><strong>Technos :</strong> HTML, CSS, JavaScript, PHP (back-end), MySQL</p>
+                <a href="javascript:void(0)" class="project-link" aria-label="Voir le jobboard">Voir le projet</a>
+            </div>
+
+            <div class="project-card">
+                <h3>Racing Game — Jeu 2D en Java</h3>
+                <p>Jeu de course 2D développé en Java (Java2D/AWT) avec gestion des collisions, IA basique et mécanique de score.</p>
+                <p><strong>Technos :</strong> Java (Java2D), OOP, boucle de jeu</p>
+                <a href="javascript:void(0)" class="project-link" aria-label="Voir le jeu racing">Voir le projet</a>
+            </div>
+
+            
+
+        </div>
+    </section>
+
+     
+  <section id="apprentissage" class="apprentissage">
+    <h2> Apprentissage</h2>
+    <div class="apprentissage-grid">
+        
+        <div class="apprentissage-card">
+            <h3>Bem Tech</h3>
+            <p>2 Année (1ère et 2ème année) en Bachelor Informatique et Technologies Numériques.</p>
+        </div>
+
+        <div class="apprentissage-card">
+            <h3>Junia</h3>
+            <p>1 Année (3ème année) en Cycle Informatique et Réseaux</p>
+        </div>
+
+        <div class="apprentissage-card">
+            <h3>EPITECH</h3>
+            <p>Année en cours en pré-MSC</p>
+        </div>
+
+    </div>
+</section>
+
+
+   
+    <section id="contact" class="contact">
+        <h2> Contactez-moi</h2>
+        <div id="form-message" aria-live="polite" style="max-width:500px;margin:0 auto 1rem;display:none;padding:0.8rem;border-radius:8px;"></div>
+        <!-- Formspree endpoint set by user -->
+        <form id="contact-form" class="contact-form" method="post" action="https://formspree.io/f/xvgvogbp">
+            <input type="text" name="nom" placeholder="Votre nom" required>
+            <!-- Formspree expects the reply-to field to be named _replyto -->
+            <input type="email" name="_replyto" placeholder="Votre email" required>
+            <textarea name="message" placeholder="Votre message" rows="5" required></textarea>
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+
+    <script>
+        
+        (function(){
+            var bang = document.querySelector('.Bang');
+            var menu = document.getElementById('nav-menu');
+            if(!bang || !menu) return;
+            bang.addEventListener('click', function(){
+                var expanded = this.getAttribute('aria-expanded') === 'true';
+                this.setAttribute('aria-expanded', String(!expanded));
+                menu.classList.toggle('open');
+                if(menu.classList.contains('open')){
+                    menu.querySelector('a')?.focus();
+                }
+            });
+        })();
+
+        
+        (function(){
+            var form = document.getElementById('contact-form');
+            var msgDiv = document.getElementById('form-message');
+            if(!form || !msgDiv) return;
+
+            function showMessage(text, ok){
+                msgDiv.style.display = 'block';
+                if(ok){
+                    msgDiv.style.background = '#dcfce7';
+                    msgDiv.style.color = '#065f46';
+                } else {
+                    msgDiv.style.background = '#fff1f2';
+                    msgDiv.style.color = '#7f1d1d';
+                }
+                msgDiv.textContent = text;
+            }
+
+            form.addEventListener('submit', function(e){
+                e.preventDefault();
+                var url = form.action;
+                var data = new FormData(form);
+
+                fetch(url, {
+                    method: 'POST',
+                    body: data,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                }).then(function(response){
+                    if(response.ok){
+                        showMessage('Merci — votre message a bien été envoyé.', true);
+                        form.reset();
+                    } else {
+                        response.json().then(function(json){
+                            var err = (json && json.error) ? json.error : 'Une erreur est survenue lors de l\'envoi.';
+                            showMessage(err, false);
+                        }).catch(function(){
+                            showMessage('Une erreur est survenue lors de l\'envoi.', false);
+                        });
+                    }
+                }).catch(function(){
+                    showMessage('Impossible de contacter le service de formulaire. Vérifiez votre connexion.', false);
+                });
+            });
+        })();
+    </script>
+
+    <footer>
+        <p>&copy; 2025 Martial Félix Kantoussan. Tous droits réservés.</p>
+    </footer>
+
+
+</body>
+</html>
